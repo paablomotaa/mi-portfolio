@@ -4,7 +4,6 @@ import { Grid, MeshDistortMaterial, Float } from "@react-three/drei";
 import { useMemo, useRef } from "react";
 import * as THREE from "three";
 
-// Estado compartido entre la UI (scroll, hover) y la escena 3D.
 export const sceneState = { p: 0, accent: "#ff2e88" };
 
 function Dust() {
@@ -36,7 +35,6 @@ function Core() {
   useFrame((s, dt) => {
     const wide = size.width > 768, p = sceneState.p, k = 1 - Math.exp(-4 * dt);
     g.current.position.x += ((wide ? viewport.width * 0.2 : 0) - g.current.position.x) * k;
-    // En móvil el canvas es un bloque propio encima del texto: núcleo centrado y algo más pequeño.
     g.current.position.y = wide ? p * 1.5 : 0;
     g.current.scale.setScalar(wide ? 1 - p * 0.35 : 0.72);
     g.current.rotation.y += ((s.pointer.x * 0.5 + p * Math.PI * 3) - g.current.rotation.y) * k;

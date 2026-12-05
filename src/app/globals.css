@@ -15,7 +15,6 @@ html { scroll-behavior: smooth; background: var(--color-void); }
 body { background: transparent; color: var(--color-ice); font-family: var(--font-sans); }
 ::selection { background: var(--color-mag); color: #000; }
 
-/* líneas de escaneo muy sutiles sobre toda la página */
 body::after {
   content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50;
   background: repeating-linear-gradient(0deg, rgb(255 255 255 / 0.025) 0 1px, transparent 1px 3px);
