@@ -63,8 +63,8 @@ export default function Portfolio() {
   const headline = "Software de la base de datos a la interfaz".split(" ");
 
   return (
-    <div ref={root}>
-      <Scene />
+    <div ref={root} className="relative">
+      <div className="absolute inset-x-0 top-0 z-0 h-[48vh] md:fixed md:inset-0 md:h-auto"><Scene /></div>
       <motion.div style={{ scaleY: bar }} className="fixed left-0 top-0 z-40 h-screen w-px origin-top bg-mag" />
 
       <header className="fixed inset-x-0 top-0 z-30 flex items-center justify-between px-6 py-5 md:px-10">
@@ -79,7 +79,7 @@ export default function Portfolio() {
         </nav>
       </header>
 
-      <main>
+      <main className="relative z-10">
         <section className="mx-auto flex min-h-screen max-w-6xl flex-col justify-end px-6 pb-16 pt-[50vh] md:justify-center md:pb-0 md:pt-0 md:px-10">
           <p className="glitch mb-6 w-fit font-mono text-sm text-cy">{ME.name} · {ME.role}</p>
           <h1 className="max-w-3xl font-display text-4xl font-semibold leading-[1.1] md:text-6xl">
