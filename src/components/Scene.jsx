@@ -36,8 +36,9 @@ function Core() {
   useFrame((s, dt) => {
     const wide = viewport.width > 7, p = sceneState.p, k = 1 - Math.exp(-4 * dt);
     g.current.position.x += ((wide ? viewport.width * 0.2 : 0) - g.current.position.x) * k;
-    g.current.position.y = p * 1.5;
-    g.current.scale.setScalar(1 - p * 0.35);
+    // En móvil el núcleo se hace más pequeño y sube a la parte alta, sobre el texto.
+    g.current.position.y = (wide ? 0 : viewport.height * 0.25) + p * 1.5;
+    g.current.scale.setScalar((1 - p * 0.35) * (wide ? 1 : 0.42));
     g.current.rotation.y += ((s.pointer.x * 0.5 + p * Math.PI * 3) - g.current.rotation.y) * k;
     g.current.rotation.x += ((-s.pointer.y * 0.3) - g.current.rotation.x) * k;
     wire.current.rotation.y += dt * 0.12;

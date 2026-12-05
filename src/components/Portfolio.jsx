@@ -80,7 +80,7 @@ export default function Portfolio() {
       </header>
 
       <main>
-        <section className="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 md:px-10">
+        <section className="mx-auto flex min-h-screen max-w-6xl flex-col justify-end px-6 pb-16 pt-[50vh] md:justify-center md:pb-0 md:pt-0 md:px-10">
           <p className="glitch mb-6 w-fit font-mono text-sm text-cy">{ME.name} · {ME.role}</p>
           <h1 className="max-w-3xl font-display text-4xl font-semibold leading-[1.1] md:text-6xl">
             {headline.map((w, i) => (
