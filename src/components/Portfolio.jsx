@@ -138,7 +138,7 @@ export default function Portfolio() {
           </Section>
 
           <Section id="stack" title="Stack">
-            <p className="mb-8 max-w-prose text-mute">Pasa el cursor por un grupo y el núcleo 3D cambia de color. Las marcadas como «ampliando» son lo que estoy estudiando ahora.</p>
+            <p className="mb-8 max-w-prose text-mute">Tecnologías que utilizo y que a día de hoy estoy aprendiendo.</p>
             <div className="grid gap-px bg-white/10 sm:grid-cols-2">
               {STACK.map((g) => (
                 <div key={g.g} {...accent(g.c)} className="bg-void p-6 transition-colors hover:bg-white/[0.03]">
