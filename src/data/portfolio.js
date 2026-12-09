@@ -2,6 +2,7 @@ export const ME = {
   name: "Pablo Manuel Mota García",
   handle: "pablo-dev",
   role: "Desarrollador web",
+  photo: "/foto.jpg", // pon tu foto en public/foto.jpg
   email: "pablomotaa2005@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/paablomotaa" },
