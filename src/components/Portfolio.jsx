@@ -20,6 +20,25 @@ function Section({ id, title, children }) {
   );
 }
 
+function Photo({ src, name }) {
+  const [ok, setOk] = useState(true);
+  return (
+    <figure className="relative mx-auto w-full max-w-xs lg:max-w-none">
+      <div className="relative aspect-[4/5] overflow-hidden border border-white/15 bg-white/[0.03]">
+        {ok ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={src} alt={`Foto de ${name}`} onError={() => setOk(false)} className="size-full object-cover grayscale contrast-110 transition duration-500 hover:grayscale-0" />
+        ) : (
+          <p className="grid size-full place-items-center p-6 text-center font-mono text-xs text-mute">Añade tu foto en public/foto.jpg</p>
+        )}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-mag/25 to-transparent mix-blend-screen" />
+      </div>
+      <span className="absolute -left-2 -top-2 size-5 border-l-2 border-t-2 border-cy" />
+      <span className="absolute -bottom-2 -right-2 size-5 border-b-2 border-r-2 border-mag" />
+    </figure>
+  );
+}
+
 function Job({ job, open, onToggle }) {
   return (
     <div className="border-b border-white/10">
@@ -98,6 +117,8 @@ export default function Portfolio() {
 
         <div className="bg-void/80 backdrop-blur-[3px]">
           <Section id="sobre-mi" title="Sobre mí">
+            <div className="grid gap-12 lg:grid-cols-[1fr_18rem]">
+            <div className="order-last lg:order-first">
             <p className="max-w-prose text-xl leading-relaxed">
               Me interesa el desarrollo de software completo: frontend, backend, aplicaciones web y móviles, bases de datos e inteligencia artificial. Aprendo probando herramientas nuevas y construyendo proyectos propios que resuelvan algo útil.
             </p>
@@ -111,6 +132,9 @@ export default function Portfolio() {
                 </li>
               ))}
             </ul>
+            </div>
+            <Photo src={ME.photo} name={ME.name} />
+            </div>
           </Section>
 
           <Section id="stack" title="Stack">
