@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfolio · Pablo Manuel Mota García
 
-## Getting Started
+Portfolio personal de desarrollador web con estética cyberpunk minimalista y una escena 3D interactiva que reacciona al cursor y al scroll.
 
-First, run the development server:
+**Demo:** https://mi-portfolio-fawn.vercel.app/
+
+<!-- Añade una captura: ![Captura del portfolio](./public/captura.png) -->
+
+## Tecnologías
+
+- [Next.js](https://nextjs.org) (App Router) y React
+- [Three.js](https://threejs.org), [React Three Fiber](https://r3f.docs.pmnd.rs) y [drei](https://github.com/pmndrs/drei) para la escena 3D
+- [GSAP](https://gsap.com) y [Motion](https://motion.dev) para las animaciones
+- [Tailwind CSS](https://tailwindcss.com) para los estilos
+- [Lucide](https://lucide.dev) para los iconos
+
+## Cómo ejecutarlo
+
+Necesitas Node 20 o superior.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Para generar la versión de producción:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Cómo personalizarlo
 
-To learn more about Next.js, take a look at the following resources:
+- **Contenido** (nombre, formación, stack, experiencia, proyectos y enlaces): `src/data/portfolio.js`
+- **Foto:** `public/foto.jpg`
+- **Escena 3D:** `src/components/Scene.jsx`
+- **Secciones e interfaz:** `src/components/Portfolio.jsx`
+- **Colores y tipografías:** `src/app/globals.css` y `src/app/layout.js`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estructura
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/            # layout, página y estilos globales
+├── components/     # Portfolio (interfaz) y Scene (3D)
+└── data/           # contenido del portfolio
+public/             # foto y recursos estáticos
+```
 
-## Deploy on Vercel
+## Despliegue
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+La forma más sencilla es [Vercel](https://vercel.com/new): importa el repositorio de GitHub y se despliega sin configuración adicional.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contacto
+
+- Correo: pablomotaa2005@gmail.com
+- [GitHub](https://github.com/paablomotaa)
+- [LinkedIn](https://www.linkedin.com/in/pablo-mota-malaga)
