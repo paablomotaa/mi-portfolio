@@ -99,7 +99,7 @@ export const JOBS = [
 ];
 
 export const PROJECTS = [
-  { t: "NEXUS", d: "Plataforma de worldbuilding asistida por IA para escritores. Permite construir universos ficticios, gestionar personajes, localizaciones, facciones y cronologías mediante una arquitectura modular e integración con modelos de IA.",
+  { t: "NEXUS (ON WORK)", d: "Plataforma de worldbuilding asistida por IA para escritores. Permite construir universos ficticios, gestionar personajes, localizaciones, facciones y cronologías mediante una arquitectura modular e integración con modelos de IA.",
   tags: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "PostgreSQL", "pgvector", "Gemini", "Docker"], href: "https://github.com/paablomotaa/nexus" },
   { t: "Tienda digital", d: "Tienda con parte pública y panel de administración con CRUD, inicio de sesión y carrito guardado en la sesión.", tags: ["Java", "Servlets", "JSP", "Tomcat", "MySQL"], href: "https://github.com/paablomotaa/tiendaDigital" },
   { t: "Pulse (TFG)", d: "Red social de deportes, con registro de pasos, misiones y dieta personalizada con IA", tags: ["Kotlin", "Jetpack Compose", "Android"], href: "https://github.com/paablomotaa/Pulse" },
